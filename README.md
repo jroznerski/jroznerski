@@ -6,6 +6,7 @@
 </p>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/jakub-roznerski-2a4b1423b/"><img src="https://img.shields.io/badge/LinkedIn-Jakub%20Roznerski-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://github.com/jroznerski?tab=repositories"><img src="https://img.shields.io/badge/Projects-see%20below-7c3aed?style=for-the-badge&logo=github" /></a>
   <img src="https://img.shields.io/badge/Open%20to-Opportunities-10b981?style=for-the-badge" />
 </p>
@@ -86,5 +87,8 @@ My work focuses on:
 ---
 
 <p align="center">
-  <i>Always open to interesting data science problems and collaborations.</i>
+  <i>Always open to interesting data science problems and collaborations.</i><br><br>
+  <a href="https://www.linkedin.com/in/jakub-roznerski-2a4b1423b/">
+    <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+  </a>
 </p>
