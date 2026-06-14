@@ -1,0 +1,90 @@
+<h1 align="center">Hi, I'm Jakub 👋</h1>
+
+<p align="center">
+  <b>Data Scientist</b> based in Poland 🇵🇱<br>
+  Building production-grade ML systems — from statistical analysis to deployed APIs
+</p>
+
+<p align="center">
+  <a href="https://github.com/jroznerski?tab=repositories"><img src="https://img.shields.io/badge/Projects-see%20below-7c3aed?style=for-the-badge&logo=github" /></a>
+  <img src="https://img.shields.io/badge/Open%20to-Opportunities-10b981?style=for-the-badge" />
+</p>
+
+---
+
+## 🧠 About Me
+
+I work across the full data science lifecycle — from exploratory analysis and statistical hypothesis testing to training ML models, building REST APIs, and shipping interactive dashboards.
+
+My work focuses on:
+- **Rigorous statistics** — hypothesis testing with proper effect sizes, not just p-values
+- **Production mindset** — models that serve real predictions, not just notebooks
+- **Clear communication** — dashboards and docs that translate findings into decisions
+
+---
+
+## 🛠 Tech Stack
+
+**Languages & Core**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)
+
+**ML & Data Science**
+
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-FF6600?style=flat-square&logo=xgboost&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![SHAP](https://img.shields.io/badge/SHAP-explainability-7c3aed?style=flat-square)
+![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white)
+
+**APIs & Deployment**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white)
+
+**Statistical Analysis**
+
+![Hypothesis Testing](https://img.shields.io/badge/Hypothesis%20Testing-χ²%20·%20t--test%20·%20Mann--Whitney-3b82f6?style=flat-square)
+![Effect Sizes](https://img.shields.io/badge/Effect%20Sizes-Cohen's%20d%20·%20Cramér's%20V-3b82f6?style=flat-square)
+
+---
+
+## 🚀 Featured Project
+
+### 🛡️ [ChurnGuard — Customer Churn Intelligence Platform](https://github.com/jroznerski/ChurnGuard)
+
+> End-to-end ML system predicting customer churn in real time
+
+| Component | Details |
+|---|---|
+| **Pipeline** | Data ingestion → feature engineering → XGBoost (CV AUC 0.75) → SHAP |
+| **Hypothesis Testing** | 5 statistical tests (χ², Welch t-test, Mann-Whitney U) with effect sizes |
+| **API** | FastAPI REST — single & batch prediction, model metrics, live test results |
+| **Dashboard** | Streamlit 4-page app — overview, hypothesis tests, live prediction, model performance |
+| **Infrastructure** | Docker Compose, GitHub Actions CI, pytest (28 tests) |
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-FF6600?style=flat-square)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=jroznerski&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jroznerski&layout=compact&theme=tokyonight&hide_border=true" height="150" />
+</p>
+
+---
+
+<p align="center">
+  <i>Always open to interesting data science problems and collaborations.</i>
+</p>
