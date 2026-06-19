@@ -41,6 +41,13 @@ My work focuses on:
 ![SHAP](https://img.shields.io/badge/SHAP-explainability-7c3aed?style=flat-square)
 ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white)
 
+**Deep Learning & NLP**
+
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
+![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+
 **APIs & Deployment**
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
@@ -55,7 +62,7 @@ My work focuses on:
 
 ---
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
 
 ### 🛡️ [ChurnGuard — Customer Churn Intelligence Platform](https://github.com/jroznerski/ChurnGuard)
 
@@ -74,6 +81,64 @@ My work focuses on:
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+### 🏠 [Property Pricing PL — Warsaw Apartment Price Predictor](https://github.com/jroznerski/property-pricing-pl)
+
+> Production-style ML system predicting Warsaw apartment prices, refreshed weekly with live Otodom data
+
+| Component | Details |
+|---|---|
+| **Data** | ~19 months of Polish real estate listings (Aug 2023 – Jun 2024) + weekly live scraping |
+| **Pipeline** | Feature engineering → model training → automated weekly refresh |
+| **Scope** | End-to-end: data collection, preprocessing, modelling, deployment |
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+
+---
+
+## 📁 More Projects
+
+### 📊 Statistical Analysis & Experimentation
+
+| Project | Description | Stack |
+|---|---|---|
+| [ab_testing](https://github.com/jroznerski/ab_testing) | Frequentist A/B test for an e-commerce page redesign — Z-test, Welch t-test, power analysis, effect sizes | Python · SciPy · Jupyter |
+| [esg_risk_ml_project](https://github.com/jroznerski/esg_risk_ml_project) | ESG risk classification using Random Forest | Python · scikit-learn |
+| [credit_score_classification](https://github.com/jroznerski/credit_score_classification) | Credit score classification with precision/recall analysis | Python · scikit-learn |
+| [default_rate_calculation](https://github.com/jroznerski/default_rate_calculation) | Default rate vs. macroeconomic factors in a hypothetical Polish bank | Python · pandas |
+
+### 🧬 Deep Learning & Computer Vision
+
+| Project | Description | Stack |
+|---|---|---|
+| [brest_cancer_prediction](https://github.com/jroznerski/brest_cancer_prediction) | Master's thesis — IDC detection from histopathology images with SVC, CNN & EfficientNetB0 | TensorFlow · Keras · scikit-learn |
+| [smokers_detection](https://github.com/jroznerski/smokers_detection) | Binary CNN classifier for smoker vs. non-smoker image detection | TensorFlow · Keras |
+| [reuters](https://github.com/jroznerski/reuters) | Multi-class neural network classifier for Reuters news articles | TensorFlow · Keras |
+
+### 🗣️ NLP & Text Classification
+
+| Project | Description | Stack |
+|---|---|---|
+| [roberta_fake_job](https://github.com/jroznerski/roberta_fake_job) | Fake job posting detection using RoBERTa | HuggingFace · PyTorch |
+| [NLP_word_embeddings](https://github.com/jroznerski/NLP_word_embeddings) | Word embedding experiments with Word2Vec and GloVe | Python · Gensim |
+| [NLP_intro](https://github.com/jroznerski/NLP_intro) | Sentiment analysis on the Sentimental_Data dataset | Python · NLTK |
+
+### 🔧 Regression & Classical ML
+
+| Project | Description | Stack |
+|---|---|---|
+| [vehicles](https://github.com/jroznerski/vehicles) | Polynomial regression + Ridge regularization on a vehicles dataset (R²=0.93) | Python · scikit-learn |
+| [stroke_predict](https://github.com/jroznerski/stroke_predict) | Stroke likelihood prediction from patient health features | Python · scikit-learn |
+| [pointed-gun-at-person_model](https://github.com/jroznerski/pointed-gun-at-person_model) | ML classifier for Phoenix PD incidents involving drawn firearms | Python · scikit-learn |
+
+### ⚙️ Data Engineering & APIs
+
+| Project | Description | Stack |
+|---|---|---|
+| [vietnam_war_pyspark](https://github.com/jroznerski/vietnam_war_pyspark) | PySpark analysis of Vietnam War bombing operations (1955–1975) | PySpark · Python |
+| [NIST_API](https://github.com/jroznerski/NIST_API) | Script for downloading vulnerability reports from the NVD API | Python |
+| [Gmail_API](https://github.com/jroznerski/Gmail_API) | Gmail API client for authenticating and downloading email attachments | Python |
 
 ---
 
