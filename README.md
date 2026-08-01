@@ -1,14 +1,17 @@
 <h1 align="center">Hi, I'm Jakub 👋</h1>
 
 <p align="center">
-  <b>Data Scientist</b> based in Poland 🇵🇱<br>
-  Building production-grade ML systems — from statistical analysis to deployed APIs
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1000&color=7C3AED&center=true&vCenter=true&width=500&lines=Data+Scientist+%F0%9F%87%B5%F0%9F%87%B1;Building+production-grade+ML+systems;XGBoost+%C2%B7+FastAPI+%C2%B7+Docker+%C2%B7+SHAP;From+EDA+to+deployed+APIs" alt="Typing SVG" />
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/jakub-roznerski-2a4b1423b/"><img src="https://img.shields.io/badge/LinkedIn-Jakub%20Roznerski-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://github.com/jroznerski?tab=repositories"><img src="https://img.shields.io/badge/Projects-see%20below-7c3aed?style=for-the-badge&logo=github" /></a>
   <img src="https://img.shields.io/badge/Open%20to-Opportunities-10b981?style=for-the-badge" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=jroznerski&color=7c3aed&style=flat-square&label=Profile+Views" />
 </p>
 
 ---
@@ -167,6 +170,10 @@ My work focuses on:
 ---
 
 ## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=jroznerski&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub Trophies" />
+</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=jroznerski&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
