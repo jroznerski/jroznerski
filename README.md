@@ -82,6 +82,30 @@ My work focuses on:
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
+---
+
+### 🔍 [Vehicle Insurance Claim Fraud Detection](https://github.com/jroznerski/vehicle-claim-fraud-detection)
+
+> End-to-end ML pipeline for detecting fraudulent insurance claims, served via a production-ready REST API
+
+| Component | Details |
+|---|---|
+| **Dataset** | 15,420 claims · ~6% fraud rate · heavily imbalanced (Kaggle) |
+| **Pipeline** | `SimpleImputer → SMOTE → XGBClassifier` — full pipeline serialised to `.pkl`, no preprocessing at inference |
+| **Feature Engineering** | Ordinal encoding for ordered categoricals, claim delay feature, `PolicyNumber` leak removed |
+| **Tuning** | GridSearchCV · 5-fold stratified CV · CV Average Precision 0.26 |
+| **Explainability** | SHAP TreeExplainer (global + per-prediction) · logistic regression (statsmodels) for coefficient analysis · χ² feature significance test |
+| **API** | FastAPI REST — returns fraud probability + binary flag at configurable threshold |
+| **Deployment** | Docker (`python:3.11-slim`) · threshold 0.091 chosen as precision/recall tradeoff for manual review flagging |
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-FF6600?style=flat-square)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![SHAP](https://img.shields.io/badge/SHAP-explainability-7c3aed?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+---
+
 ### 🏠 [Property Pricing PL — Warsaw Apartment Price Predictor](https://github.com/jroznerski/property-pricing-pl)
 
 > Production-style ML system predicting Warsaw apartment prices, refreshed weekly with live Otodom data
