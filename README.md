@@ -172,10 +172,6 @@ My work focuses on:
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=jroznerski&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub Trophies" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=jroznerski&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
