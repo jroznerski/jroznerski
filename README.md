@@ -111,13 +111,13 @@ My work focuses on:
 
 ### 🏠 [Property Pricing PL — Warsaw Apartment Price Predictor](https://github.com/jroznerski/property-pricing-pl)
 
-> Production-style ML system predicting Warsaw apartment prices, refreshed weekly with live Otodom data
+> Production-style ML system predicting Warsaw apartment prices
 
 | Component | Details |
 |---|---|
-| **Data** | ~19 months of Polish real estate listings (Aug 2023 – Jun 2024) + weekly live scraping |
-| **Pipeline** | Feature engineering → model training → automated weekly refresh |
-| **Scope** | End-to-end: data collection, preprocessing, modelling, deployment |
+| **Data** | ~19 months of Polish real estate listings (Aug 2023 – Jun 2024, Kaggle) |
+| **Pipeline** | Feature engineering → XGBoost training → FastAPI + Streamlit deployment |
+| **Explainability** | SHAP feature contributions per prediction |
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
